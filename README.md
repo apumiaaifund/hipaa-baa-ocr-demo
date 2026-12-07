@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/hipaa-baa-ocr-demo)](https://m8ven.ai/mcp/apumiaaifund/hipaa-baa-ocr-demo?s=readme)
+
 # APUMIA HIPAA-BAA & HHS OCR Auditor MCP Server (SYSTEM #53)
 
 [![M8ven Trust](https://shields.io)](https://m8ven.ai/verify/apumiaaifund/hipaa-baa-ocr-demo)
